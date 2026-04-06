@@ -118,9 +118,22 @@ GET /api/dashboard/trends
 
 **Postman Collection**
 
-You can test all APIs using the Postman collection:
+Download the collection from the repository:
 
-Add your Postman collection link or file here
+postman/finance-backend.postman_collection.json
+
+**How to Use**
+
+- Open Postman
+- Click Import
+- Upload the collection file or paste the link
+- Set the environment variable:
+
+token = your_jwt_token
+
+- Add header in protected routes:
+
+Authorization: Bearer {{token}}
 
 **Assumptions**
 
