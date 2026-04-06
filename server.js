@@ -5,6 +5,7 @@ const connectDB = require("./src/config/db");
 const testRoutes = require("./src/routes/testRoutes");
 const authRoutes = require("./src/routes/authRoutes");
 const recordRoutes = require("./src/routes/recordRoutes");
+const dashboardRoutes = require("./src/routes/dashboardRoutes");
 
 const app = express();
 
@@ -20,6 +21,8 @@ app.use(express.json()); // parse JSON
 app.use("/api/auth", authRoutes);
 
 
+
+app.use("/api/dashboard", dashboardRoutes);
 
 app.use("/api/records", recordRoutes);
 
